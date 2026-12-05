@@ -21,8 +21,8 @@ const DATA = {
     en: "École Polytechnique Graduate Engineer • AI, Data Science & Computer Vision"
   },
   lede: {
-    fr: "Ingénieur diplômé de l'École Polytechnique en mathématiques appliquées et informatique, j'entre en M.Sc. Bioinformatics à DTU. Je construis des systèmes d'apprentissage automatique et profond qui tournent en conditions réelles, et je cherche un poste étudiant à temps partiel en IA / data science à partir de septembre 2026.",
-    en: "École Polytechnique graduate engineer in applied mathematics and computer science, starting an M.Sc. in Bioinformatics at DTU. I build machine and deep learning systems that run in real conditions, and I'm looking for a part-time student assistant position in AI / data science from September 2026."
+    fr: "Ingénieur diplômé de l'École Polytechnique en mathématiques appliquées et informatique, je poursuis actuellement un M.Sc. en bioinformatique à DTU. Je recherche un stage de fin d'études (master's thesis) en IA pour la santé et la génomique, à partir de juillet 2027.",
+    en: "École Polytechnique graduate engineer in applied mathematics and computer science, currently pursuing an M.Sc. in Bioinformatics at DTU. I am looking for a master's thesis internship in AI for healthcare and genomics, starting in July 2027."
   },
   cta2: { fr: "Télécharger mon CV", en: "Download my CV" },
 
@@ -860,8 +860,8 @@ const DATA = {
   ],
 
   contact_lede: {
-    fr: "Je cherche un poste étudiant à temps partiel en IA / data science à partir de septembre 2026, dans la région de Copenhague.",
-    en: "I'm looking for a part-time student assistant position in AI / data science from September 2026, in the Copenhagen area."
+    fr: "Je recherche un stage de fin d'études (master's thesis) en IA pour la santé et la génomique, à partir de juillet 2027.",
+    en: "I am looking for a master's thesis internship in AI for healthcare and genomics, starting in July 2027."
   },
 
   /* ---------- page "À propos" / About ---------- */
@@ -901,8 +901,8 @@ const DATA = {
     },
     closing: {
       title:   { fr: "La suite", en: "What's next" },
-      body:    { fr: "Je recherche activement un poste d'assistant étudiant dans la région de Copenhague, en IA ou data science, de préférence dans le domaine de la santé et des sciences de la vie.",
-                 en: "I am actively looking for a student assistant position in the Copenhagen area, in AI or data science, preferably in the field of healthcare and life sciences." }
+      body:    { fr: "Je recherche activement un stage de fin d'études (master's thesis) à partir de juillet 2027, en IA ou data science appliquées à la santé et à la génomique.",
+                 en: "I am actively looking for a master's thesis internship starting in July 2027, in AI or data science applied to healthcare and genomics." }
     }
   }
 };
