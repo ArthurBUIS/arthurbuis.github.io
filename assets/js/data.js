@@ -836,12 +836,12 @@ const DATA = {
   ],
 
   skills: [
-    { icon: "👁️", title: {fr:"Vision par ordinateur",en:"Computer vision"}, items: {fr:"OpenCV • YOLO • MediaPipe • Segmentation • Stitching",en:"OpenCV • YOLO • MediaPipe • Segmentation • Stitching"} },
-    { icon: "⌨️", title: {fr:"Langages",en:"Programming languages"}, items: {fr:"Python (avancé) • OCaml • C • Java • R • SQL • TypeScript • JavaScript",en:"Python (advanced) • OCaml • C • Java • R • SQL • TypeScript • JavaScript"} },
-    { icon: "🧠", title: {fr:"Machine et Deep Learning",en:"Machine and deep learning"}, items: {fr:"PyTorch • TensorFlow • Scikit-learn • RNN • LSTM • Transformers • VLM",en:"PyTorch • TensorFlow • Scikit-learn • RNN • LSTM • Transformers • VLM"} },
-    { icon: "📊", title: {fr:"Data Science",en:"Data science"}, items: {fr:"Analyse de données • Web scraping • Bases de données de graphes • Traitement du signal",en:"Data analysis • Web scraping • Graph databases • Signal processing"} },
-    { icon: "⚙️", title: {fr:"Outils & calcul",en:"Tools and computing"}, items: {fr:"Git • GitHub • Docker • Linux (shell) • Slurm • MPI • OpenMP • CUDA",en:"Git • GitHub • Docker • Linux (shell) • Slurm • MPI • OpenMP • CUDA"} },
-    { icon: "💬", title: {fr:"LLM & NLP",en:"LLMs and NLP"}, items: {fr:"RAG • LangChain • vLLM • Plongements lexicaux",en:"RAG • LangChain • vLLM • Word embeddings"} }
+    { icon: "🧬", title: {fr:"Bioinformatique et omiques",en:"Bioinformatics and omics"}, items: {fr:"Expression différentielle RNA-seq (DESeq2) • Analyse d'isoformes (DEXSeq) • Analyse d'enrichissement (GSEA) • Biologie des réseaux (PPI, igraph) • Intégration multi-omiques",en:"RNA-seq differential expression (DESeq2) • Isoform analysis (DEXSeq) • Enrichment analysis (GSEA) • Network biology (PPI, igraph) • Multi-omics integration"} },
+    { icon: "⌨️", title: {fr:"Langages",en:"Programming languages"}, items: {fr:"Python (avancé) • R (tidyverse, Bioconductor) • SQL • OCaml • C • Java • TypeScript • JavaScript",en:"Python (advanced) • R (tidyverse, Bioconductor) • SQL • OCaml • C • Java • TypeScript • JavaScript"} },
+    { icon: "🧠", title: {fr:"Machine et Deep Learning",en:"Machine and deep learning"}, items: {fr:"PyTorch • TensorFlow • Scikit-learn • XGBoost • Évaluation de modèles (validation croisée) • RNN • LSTM • Transformers • VLM",en:"PyTorch • TensorFlow • Scikit-learn • XGBoost • Model evaluation (cross-validation) • RNN • LSTM • Transformers • VLM"} },
+    { icon: "📊", title: {fr:"Statistiques et data science",en:"Statistics and data science"}, items: {fr:"Tests statistiques et correction FDR • ACP • Analyse de survie • Modélisation par EDO et simulation stochastique • Analyse de données • Web scraping • NoSQL (MongoDB) • Analyse de graphes (NetworkX)",en:"Statistical testing and FDR correction • PCA • Survival analysis • ODE and stochastic modelling • Data analysis • Web scraping • NoSQL (MongoDB) • Graph analysis (NetworkX)"} },
+    { icon: "⚙️", title: {fr:"Outils & calcul",en:"Tools and computing"}, items: {fr:"Git • GitHub • Docker • Linux (shell) • Slurm • MPI • OpenMP • CUDA • Quarto",en:"Git • GitHub • Docker • Linux (shell) • Slurm • MPI • OpenMP • CUDA • Quarto"} },
+    { icon: "👁️", title: {fr:"Vision par ordinateur et LLM",en:"Computer vision and LLMs"}, items: {fr:"OpenCV • YOLO • MediaPipe • Segmentation • Stitching • RAG • LangChain • vLLM • Plongements lexicaux",en:"OpenCV • YOLO • MediaPipe • Segmentation • Stitching • RAG • LangChain • vLLM • Word embeddings"} }
   ],
 
   outside: [
